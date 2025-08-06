@@ -132,7 +132,7 @@ function stopRolling() {
 // --- Modal Logic ---
 function showModal(fortune) {
     // DANGEROUS: Renders the saved HTML directly in the modal.
-    modalFortuneContent.innerHTML = "you will be...<br>" + fortune.rawHTML;
+    modalFortuneContent.innerHTML = "you will be a(n)...<br>" + fortune.rawHTML;
     modal.className = 'modal';
 }
 
