@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Computer Science Club Fortune Teller</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script defer src="https://www.gstatic.com/firebasejs/11.2.0/firebase-app-compat.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/11.2.0/firebase-auth-compat.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/11.2.0/firebase-database-compat.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/11.2.0/firebase-firestore-compat.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/11.2.0/firebase-functions-compat.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/11.2.0/firebase-messaging-compat.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/11.2.0/firebase-storage-compat.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/11.2.0/firebase-analytics-compat.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/11.2.0/firebase-remote-config-compat.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/11.2.0/firebase-performance-compat.js"></script>
+
+   
+  </head>
+  <body>
+    <div id = "glazemyself">Site by Max Z.</div>
+    <div class="main-container">
+        <aside class="sidebar">
+            <div class="add-fortune-section">
+                <h2>Add a fortune (Edit HTML)</h2>
+                <form id="add-fortune-form">
+                    <textarea id="new-fortune-html" rows="6" required></textarea>
+                    <button type="submit">Add<img src = "firebase.png" id = "firebase"></button>
+                </form>
+            </div>
+            <div class="fortune-bank-section">
+                <h2>Potential Fortune <u>(only true if you join CS club)</u></h2>
+                <ul id="fortune-list">
+                    </ul>
+            </div>
+        </aside>
+
+        <main class="fortune-roller">
+            
+        <div class="club-header">
+<img src="logo1.png" class="club-logo-img">
+<h1 class="club-title">IHS COMPUTER SCIENCE</h1>
+</div>
+
+        <h2 id="main-subtitle">What is your CS fortune?</h2>
+
+        <div id="fortune-display-wrapper">
+            <p id="fortune-display">Click the button to begin...</p>
+        </div>
+        <button id="roll-button">Roll for Fortune</button>
+        </main>
+    </div>
+
+    <div id="result-modal" class="modal-hidden">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <div id="modal-fortune-content">
+                </div>
+            <div class="qr-code-container">
+                <p>Scan to Join the Club!</p>
+                <img src="qr.png" alt="Club Sign-up QR Code">
+            </div>
+            <button id="roll-again-button">Roll Again</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
